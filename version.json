@@ -1,0 +1,7 @@
+{
+  "build_number": 1,
+  "version_name": "1.0.0",
+  "force_update": false,
+  "apk_url": "https://github.com/TanvirLogic/UniRoom-Updates/releases/latest/download/app-release.apk",
+  "notes": "Initial release."
+}
